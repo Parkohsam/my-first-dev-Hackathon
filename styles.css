@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* header */
+
+.head{
+    background-image: url("./image/landin.jpg");
+    height: auto;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px;
+    
+    
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 10px;
+    border: none;
+    border-radius: 20px;
+    background-color: #755534a9;
+    width: 70%;
+    justify-self: center;
+    
+    align-items: center;
+    
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    color: white;
+    
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    }
+
+    nav button{
+        padding: 10px;
+        background-color: #a76c34;
+        border: none;
+        border-radius: 20px;
+        color: white;
+        cursor: pointer;
+    }
+
+    .word{
+        color: white;
+        margin-left: 100px;
+    }
+
+    .about{
+        width: 50%;
+        margin-top: 20vh;
+        margin-left: 30px;
+        color: white;
+        padding: 40px;
+    }
+
+    .about h1{
+        font-size: 40px;
+        font-weight: bold;
+    }
+
+    .about span{
+        font-size: 20px;
+    }
+
+    .about p{
+        font-size:16px;
+        line-height: 20px;
+    }
+
+    .btn{
+        padding: 10px;
+        background-color: #a76c34;
+        border: none;
+        border-radius: 20px;
+        color: white;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+
+    /* about */
+
+.info{
+    display: flex;
+    background-color: #ffffff;
+    width: 100%;
+    height: auto;
+}
+
+.right{
+    padding: 40px;
+}
+
+.left{
+    
+    height: 50vh;
+    padding: 10px 60px;
+    margin-top: 140px;
+}
+
+.left h3{
+    font-weight: 500;
+    font-size: 36px;
+    color:#A76C34 ;
+    
+}
+
+.left span{
+    color: #A76C34;
+    font-size: 32px;
+    
+}
+
+.left p{
+    font-size: 16px;
+font-weight: 400;
+line-height: 100%;
+margin-top:10px;
+}
+
+.costumer{
+    background-image: url(./image/wall.jpg);
+    height: 60vh;
+    color: white;
+}
+
+.costumer h2{
+    text-align: center;
+    padding: 20px 20px;
+    
+    
+}
+
+.testimony{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+
+
+.card{
+    width: 20%;
+    background-color:#8143049d;
+    padding: 30px;
+    margin-top: 70px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+
+
+.card span{
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card p{
+    font-weight: 400;
+    font-size: 16px;
+    /* line-height: 100%; */
+}
+
+/* collection */
+
+.collection{
+    background-color: #e4d1c0;
+    color: #A76C34;
+}
+
+.text{
+        text-align: center;
+        padding: 20px;
+}
+
+.click{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    color: #A76C34;
+    font-weight: 400;
+    font-size: 14px;
+    /* width: 10%; */
+    cursor: pointer;
+}
+
+.click1{
+    width: 10%;
+    background-color:#A76C34 ;
+    color: white;
+}
+
+.click2{
+    width: 10%;
+    background-color: #e4d1c0;
+    border: 2px solid white;
+}
+
+.click3{
+    width: 10%;
+    background-color: #e4d1c0;
+    border: 2px solid white;
+}
+
+.click4{
+    width: 10%;
+    background-color: #e4d1c0;
+    border: 2px solid white;
+}
+
+
+
+
+
+
+
+
+
+
+   
